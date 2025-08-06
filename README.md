@@ -103,5 +103,4 @@ This project is licensed under the **MIT License** – see the [LICENSE](LICENSE
 
 ## ⭐ Star This Repo
 
-Would you like me to generate and include a `LICENSE` file as well? (MIT or another license of your choice?)
 ```
